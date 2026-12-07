@@ -1,0 +1,25 @@
+# Serhat YAZICI — Full-Stack Web Geliştirici & UI/UX Tasarımcı
+
+> Bursa merkezli, Türkiye geneli ve uzaktan çalışan Full-Stack Web Geliştirici & UI/UX Tasarımcı. Kurumsal web siteleri, özel PHP/ASP.NET yönetim panelleri (CMS) ve modern kullanıcı arayüzleri geliştirir.
+
+## Hizmetler
+- Kurumsal Web Sitesi Tasarımı & Canlı Yayın (Mobile-First, Teknik SEO Uyumlu)
+- Özel Web Uygulamaları & Yönetim Panelleri (PHP, ASP.NET C#, MySQL, SQLite)
+- UI/UX Arayüz Tasarımı & Prototipleme (Figma, Kurumsal Tasarım)
+
+## Geliştirilen Projeler
+- BizBize: Çiftlere özel kapalı devre web uygulaması (PHP, SQLite, JavaScript)
+- Budgetify: Kişisel bütçe ve finansal analiz yönetim paneli (PHP, Dashboard UI)
+- CampusPortfolio: Üniversite öğrencileri için dijital portfolyo vitrini konsepti
+
+## Müşteri İşleri
+- Baf Mobilya (https://www.bafmobilya.com/): Kurumsal ürün vitrini web sitesi
+- Cido Butik Kafe: Kurumsal tanıtım ve mobil uyumlu dijital menü arayüzü
+
+## İletişim & Bağlantılar
+- E-posta: serhatyaziciegitim@gmail.com
+- Telefon: +90 533 488 53 44
+- Konum: Bursa, Türkiye
+- GitHub: https://github.com/serhategitimhesabi
+- LinkedIn: https://www.linkedin.com/in/serhat-yazici-3a06b73b0/
+- Özgeçmiş (PDF): /contents/SERHAT%20YAZICI%20CV.pdf

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Disallow internal scripts folder
+Disallow: /scripts/
+
+Sitemap: https://serhatyazici.dev/sitemap.xml

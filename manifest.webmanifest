@@ -1,0 +1,17 @@
+{
+  "name": "Serhat YAZICI — Web Geliştirici & UI/UX Tasarımcı",
+  "short_name": "Serhat.",
+  "description": "Kurumsal web tasarım, PHP & ASP.NET web yazılımı ve UI/UX çözümleri.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090B0F",
+  "theme_color": "#090B0F",
+  "lang": "tr-TR",
+  "icons": [
+    {
+      "src": "contents/profile.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

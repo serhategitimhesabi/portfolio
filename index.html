@@ -1,505 +1,979 @@
 <!DOCTYPE html>
 <html lang="tr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Serhat YAZICI | Premium Portfölyo</title>
-    <meta name="description" content="Serhat YAZICI'nın premium portfölyo web sitesi.">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Serhat YAZICI | Portfolio</title>
+    <meta name="description" content="Bursa ve Türkiye geneli kurumsal web tasarım, PHP &amp; ASP.NET web yazılımı, CMS ve UI/UX geliştirme hizmetleri. Projeniz için hemen iletişime geçin.">
+    <meta name="keywords" content="Serhat Yazıcı, Bursa web tasarım, full-stack web geliştirici, kurumsal web sitesi, PHP geliştirici, ASP.NET geliştirici, UI UX tasarımcı, özel yazılım geliştirme, freelance web developer">
+    <meta name="author" content="Serhat YAZICI">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#090B0F">
+
+    <!-- Canonical & Language -->
+    <link rel="canonical" href="https://serhatyazici.dev/">
+    <link rel="alternate" hreflang="tr" href="https://serhatyazici.dev/">
+    <link rel="manifest" href="manifest.webmanifest">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://serhatyazici.dev/">
+    <meta property="og:site_name" content="Serhat YAZICI Portfolio">
+    <meta property="og:title" content="Serhat YAZICI | Full-Stack Web Geliştirici &amp; UI/UX Tasarımcı">
+    <meta property="og:description" content="Tasarım ve teknolojiyi bir araya getirerek modern arayüzler, kurumsal web siteleri ve ölçeklenebilir web uygulamaları geliştiriyorum.">
+    <meta property="og:image" content="contents/headerprofile.jfif">
+    <meta property="og:image:alt" content="Serhat YAZICI — Full-Stack Web Geliştirici ve UI/UX Tasarımcı">
+    <meta property="og:locale" content="tr_TR">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Serhat YAZICI | Full-Stack Web Geliştirici &amp; UI/UX Tasarımcı">
+    <meta name="twitter:description" content="Kurumsal web tasarım, PHP / ASP.NET web uygulamaları ve UI/UX çözümleri.">
+    <meta name="twitter:image" content="contents/headerprofile.jfif">
+
+    <!-- Structured Data (Schema.org JSON-LD Graph) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://serhatyazici.dev/#website",
+          "url": "https://serhatyazici.dev/",
+          "name": "Serhat YAZICI — Web Geliştirici & UI/UX Tasarımcı",
+          "inLanguage": "tr-TR",
+          "publisher": { "@id": "https://serhatyazici.dev/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://serhatyazici.dev/#person",
+          "name": "Serhat YAZICI",
+          "url": "https://serhatyazici.dev/",
+          "image": "https://serhatyazici.dev/contents/profile.jpg",
+          "jobTitle": "Full-Stack Web Geliştirici & UI/UX Tasarımcı",
+          "email": "mailto:serhatyaziciegitim@gmail.com",
+          "telephone": "+905334885344",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Bursa",
+            "addressCountry": "TR"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Manisa Celal Bayar Üniversitesi"
+          },
+          "knowsAbout": [
+            "Full-Stack Web Geliştirme",
+            "UI/UX Tasarım",
+            "PHP",
+            "ASP.NET (C#)",
+            "JavaScript",
+            "HTML5",
+            "CSS3",
+            "MySQL",
+            "SQLite",
+            "Figma",
+            "Kurumsal Web Tasarım"
+          ],
+          "sameAs": [
+            "https://github.com/serhategitimhesabi",
+            "https://www.linkedin.com/in/serhat-yazici-3a06b73b0/",
+            "https://www.instagram.com/serhatyazici.dev/"
+          ]
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://serhatyazici.dev/#service",
+          "name": "Serhat YAZICI Web Tasarım & Yazılım Hizmetleri",
+          "url": "https://serhatyazici.dev/",
+          "image": "https://serhatyazici.dev/contents/profile.jpg",
+          "telephone": "+905334885344",
+          "email": "serhatyaziciegitim@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Bursa",
+            "addressCountry": "TR"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Bursa" },
+            { "@type": "Country", "name": "Türkiye" }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Web Geliştirme ve Tasarım Hizmetleri",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Kurumsal Web Sitesi Tasarımı ve Geliştirme",
+                  "description": "Mobil uyumlu, hızlı yüklenen ve SEO uyumlu kurumsal vitrin siteleri."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Özel Web Uygulaması & Yönetim Paneli (CMS)",
+                  "description": "PHP, ASP.NET (C#), MySQL ve SQLite tabanlı güvenli web uygulamaları."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "UI/UX Arayüz Tasarımı & Prototipleme",
+                  "description": "Figma ile kullanıcı odaklı modern arayüz ve kurumsal tasarım çözümleri."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://serhatyazici.dev/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Kurumsal web sitesi veya özel yazılım projesi ne kadar sürede hazırlanır?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kurumsal tanıtım siteleri kapsamına göre genellikle 1 ila 2 hafta içinde yayına alınır. Özel yönetim panelli veya veritabanı mimarili web uygulamaları ise analiz ve test süreçleriyle birlikte proje kapsamına göre planlanır."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hazırlanan web siteleri mobil uyumlu ve SEO altyapısına hazır mı?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Evet. Tüm projeler mobile-first yaklaşımıyla her ekran boyutuna uyumlu, semantik HTML5 etiketleri, hızlı sayfa yükleme optimizasyonu ve teknik SEO standartlarıyla geliştirilir."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hangi teknolojilerle geliştirme yapıyorsunuz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ön yüzde HTML5, CSS3, JavaScript ve React temelleri; arka yüzde PHP ve ASP.NET (C#); veritabanı katmanında MySQL ve SQLite; arayüz tasarımında ise Figma kullanıyorum."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Freelance proje, staj veya tam zamanlı iş birliği için nasıl iletişime geçebilirim?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "serhatyaziciegitim@gmail.com e-posta adresinden, 0 533 488 5344 telefon numarasından veya LinkedIn üzerinden doğrudan ulaşabilirsiniz. Bursa merkezli çalışmakla birlikte Türkiye geneli uzaktan projelere açığım."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- Ambient Background -->
-    <div class="ambient-bg">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-        <div class="orb orb-3"></div>
-        <div class="noise-overlay"></div>
-    </div>
 
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">SY<span>.</span></a>
-            <div class="nav-links">
-                <a href="#hakkimda"><span>Hakkımda</span></a>
-                <a href="#egitim"><span>Eğitim</span></a>
-                <a href="#projeler"><span>Projeler</span></a>
-                <a href="#etkinlikler"><span>Etkinlikler</span></a>
-                <a href="#sertifikalar"><span>Sertifikalar</span></a>
-                <a href="#referanslar"><span>Referanslar</span></a>
-            </div>
-            <a href="#iletisim" class="nav-btn">İletişime Geç</a>
-            <div class="hamburger">
-                <i class="fas fa-bars"></i>
-            </div>
-        </div>
-    </nav>
+    <div class="page-wrapper">
 
-    <!-- Mobile Menu -->
-    <div class="mobile-menu">
-        <div class="mobile-links">
-            <a href="#hakkimda">Hakkımda</a>
-            <a href="#egitim">Eğitim</a>
-            <a href="#projeler">Projeler</a>
-            <a href="#etkinlikler">Etkinlikler</a>
-            <a href="#sertifikalar">Sertifikalar</a>
-            <a href="#referanslar">Referanslar</a>
-            <a href="#iletisim" class="mobile-nav-btn">İletişime Geç</a>
-        </div>
-    </div>
-
-    <!-- Hero Section -->
-    <header class="hero" id="home">
-        <div class="container hero-container">
-            <div class="hero-content">
-                <div class="hero-badge-modern">
-                    <div class="badge-icon"><i class="fas fa-code"></i></div>
-                    <span>Web Developer & Designer</span>
+        <!-- ════════════════════════════════════════════════════════
+             HERO SHOWCASE CARD (Referans Tasarım Üst Modül)
+             ════════════════════════════════════════════════════════ -->
+        <header class="hero-card" id="top">
+            <!-- Ambient Dual-Tone Studio Backdrop + Portrait -->
+            <div class="hero-backdrop" aria-hidden="true">
+                <div class="hero-glow hero-glow--cobalt"></div>
+                <div class="hero-glow hero-glow--amber"></div>
+                <div class="hero-portrait-wrap">
+                    <img src="contents/headerprofile.jfif" alt="" class="hero-portrait-img" loading="eager">
                 </div>
-                <h1 class="hero-title-main">
-                    <span class="title-hi">Merhaba, Ben</span><br>
-                    <span class="title-gradient">Serhat YAZICI</span>
-                </h1>
-                <p class="hero-desc">
-                    Sıradanlığın ötesinde, <strong>kurumsal</strong> ve <strong>vizyoner</strong> dijital deneyimler
-                    inşa ediyorum. Geleceğin teknolojilerini bugünün estetiğiyle buluşturuyorum.
-                </p>
-                <div class="hero-actions">
-                    <a href="#projeler" class="btn btn-primary">
-                        Keşfet <i class="fas fa-arrow-right"></i>
-                    </a>
-                    <a href="contents/SERHAT YAZICI CV.pdf" target="_blank" class="btn btn-glass">
-                        <i class="fas fa-file-pdf"></i> CV İncele
-                    </a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="profile-showcase">
-                    <div class="image-core">
-                        <img src="contents/headerprofile.jpeg" alt="Serhat YAZICI">
-                    </div>
-                    <div class="floating-badge badge-tr">
-                        <i class="fas fa-star"></i> Premium
-                    </div>
-                    <div class="floating-badge badge-bl">
-                        <i class="fas fa-code"></i> Modern
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse"></div>
-            <span>Aşağı Kaydır</span>
-        </div>
-    </header>
-
-
-    <!-- Hakkımda -->
-    <section class="about section-pad" id="hakkimda">
-        <div class="container">
-            <div class="section-title reveal-up">
-                <span class="glow-text">01 // BİYOGRAFİ</span>
-                <h2>Hakkımda</h2>
-            </div>
-            <div class="about-grid">
-                <div class="about-visual reveal-left">
-                    <div class="glass-card visual-card">
-                        <img src="contents/profile.png" alt="About" class="grayscale-img">
-                    </div>
-                </div>
-                <div class="about-info reveal-right">
-                    <p class="lead">Yazılım sadece kod yazmak değil, bir <strong>ekosistem yaratmaktır</strong>.</p>
-                    <p>Her projede, kullanıcıların ruhuna dokunan, estetik açıdan kusursuz ve performans olması için tüm
-                        çaba gösterilen
-                        sınırları zorlayan mimariler geliştiriyorum.
-
-                        <br><br>Kurumsal standartları modern dünyanın
-                        dinamikleriyle harmanlayarak, sadece bugünün değil, yarının da ihtiyaçlarını karşılayan ürünler
-                        ortaya koyuyorum.
-                    </p>
-
-                    <div class="metrics">
-                        <div class="metric-box">
-                            <span class="metric-num">2<span class="plus">+</span></span>
-                            <span class="metric-label">Yıllık Tecrübe</span>
-                        </div>
-                        <div class="metric-box">
-                            <span class="metric-num">10<span class="plus">+</span></span>
-                            <span class="metric-label">Premium Proje</span>
-                        </div>
-                        <div class="metric-box">
-                            <span class="metric-num">100<span class="plus">%</span></span>
-                            <span class="metric-label">Memnuniyet</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Eğitim (Evolving Timeline) -->
-    <section class="education section-pad" id="egitim">
-        <div class="container">
-            <div class="section-title reveal-up">
-                <span class="glow-text">02 // AKADEMİ</span>
-                <h2>Eğitim Yolculuğum</h2>
+                <div class="hero-vignette"></div>
             </div>
 
-            <div class="timeline-advanced">
-                <div class="line-progress"></div>
-                <div class="timeline-node reveal-up">
-                    <div class="node-marker"></div>
-                    <div class="node-content glass-card">
-                        <div class="node-year">2022 - 2023</div>
-                        <h3>Açık Öğretim (Lise Eğitimi)</h3>
-                        <h4>Bursa Açık Öğretim Lisesi</h4>
-                        <p>Lise eğitimimi Açık Öğretim üzerinden tamamladım. Bu süreçte hem akademik derslerimi
-                            yürütürken hem de yazılım alanına baya bir heves sararak bu alanda kendimi geliştirmeye
-                            odaklandım.</p>
-                    </div>
-                </div>
-
-                <div class="line-progress"></div>
-                <div class="timeline-node reveal-up">
-                    <div class="node-marker"></div>
-                    <div class="node-content glass-card">
-                        <div class="node-year">2023 - 2024 / 2025 - 2026</div>
-                        <h3>Dershane Kariyerim</h3>
-                        <h4>Busmek Hürriyet Dershanesi</h4>
-                        <p>Üniversite Sınavına Hazırlık Sürecim'de BUSMEK adındaki sınavla alan Devlet Dershanesine
-                            gitmeye hak kazandım.
-                            Bu süreçte 1. yılımda istediğim başarıyı elde edemesem de pes etmeyip 2. yılımda
-                            orta derece iyi bir başarı elde ederek Manisa Celal Bayar Üniversitesi Web Tasarım ve
-                            Kodlama bölümüne yerleştim.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="timeline-node reveal-up">
-                    <div class="node-marker"></div>
-                    <div class="node-content glass-card">
-                        <div class="node-year">2026</div>
-                        <h3>Web Tasarım ve Kodlama (Ön Lisans) <span style="font-size: 10px; color: silver">Hala Devam
-                                Ediyor</span></h3>
-                        <h4>Manisa Celal Bayar Üniversitesi</h4>
-                        <p>Bu serüvendeki en keyifli, en eğlenceli, en güzel ve en verimli yıllarımı üniversitede
-                            geçirdim. Üniversitede aldığım ve ayrıyeten kendi çabalarımla geliştirdiğim özelliklerimi
-                            derslerle birlikte aldığım Yapay
-                            zeka, ileri seviye web mimarileri ve kurumsal yazılım eğitimleriyle alanımda uzmanlaştım.
-                        </p>
-                        <div class="node-tags">
-                            <span>AI</span><span>Web Architecture</span><span>Design
-                                Patterns</span><span>Python</span><span>C#</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Flutter</span><span>Canva</span><span>UI/UX</span><span>Figma</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projeler (Bento 3D Grid) -->
-    <section class="projects section-pad" id="projeler">
-        <div class="container">
-            <div class="section-title reveal-up">
-                <span class="glow-text">03 // VİTRİN</span>
-                <h2>Projelerim</h2>
-            </div>
-
-            <div class="project-showcase">
-                <div class="p-card feat-1 glass-card reveal-up">
-                    <div class="p-card-inner">
-                        <div class="p-image">
-                            <img src="contents/project1.png" alt="BizBize Kapak Fotoğrafı" class="project-cover">
-                            <div class="hover-reveal-btn">İncele</div>
-                        </div>
-                        <div class="p-details">
-                            <span class="p-cat">START-UP</span>
-                            <h3>BizBize</h3>
-                            <p>BizBize, çiftlerin ilişkilerini dijital dünyada güvenle ve keyifle yaşayabilmeleri için
-                                özel olarak tasarlanmış, kapalı devre (invite-only) çalışan premium bir ilişki yönetimi
-                                ve anı biriktirme platformudur. Standart sosyal medyanın gürültüsünden uzak, sadece "iki
-                                kişiye" özel dijital bir yuvadır.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="p-card feat-2 glass-card reveal-up" style="transition-delay: 0.1s;">
-                    <div class="p-card-inner">
-                        <div class="p-image">
-                            <img src="contents/project2.png" alt="CampusPortfolio Kapak Fotoğrafı"
-                                class="project-cover">
-                            <div class="hover-reveal-btn">İncele</div>
-                        </div>
-                        <div class="p-details">
-                            <span class="p-cat">Sosyal Ağ</span>
-                            <h3>CampusPortfolio</h3>
-                            <p>CampusPortfolio, üniversite öğrencilerinin akademik projelerini dijital ortamda
-                                sergileyebildiği, portfolyo oluşturabildiği ve kariyer fırsatlarına ulaşabildiği bir
-                                proje paylaşım ve kariyer platformudur.
-
-                                Farklı bölümlerden öğrencileri tek bir çatı altında buluşturarak, projelerin
-                                görünürlüğünü artırmayı hedefler.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="p-card feat-3 glass-card reveal-up" style="transition-delay: 0.2s;">
-                    <div class="p-card-inner">
-                        <div class="p-image">
-                            <img src="contents/project3.png" alt="Kripto Analiz Kapak Fotoğrafı" class="project-cover">
-                            <div class="hover-reveal-btn">İncele</div>
-                        </div>
-                        <div class="p-details">
-                            <span class="p-cat">EĞİTİM</span>
-                            <h3>Budgetify</h3>
-                            <p>Budgetify, kullanıcıların gelir ve giderlerini kolayca takip edebildiği, bütçesini
-                                yönetebildiği ve finansal farkındalık kazanabildiği web tabanlı bir finans yönetim
-                                uygulamasıdır.
-
-                                Özellikle öğrenciler ve bireysel kullanıcılar için tasarlanmıştır.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Etkinlikler -->
-    <section class="events section-pad" id="etkinlikler">
-        <div class="container">
-            <div class="section-title reveal-up">
-                <span class="glow-text">04 // DENEYİM PAYLAŞIMI</span>
-                <h2>Etkinlikler & Seminerler</h2>
-            </div>
-
-            <div class="bento-ultimate">
-                <div class="b-box b-large glass-card reveal-up">
-                    <div class="pattern-dots"></div>
-                    <div class="b-content">
-                        <div class="b-icon"><i class="fas fa-microphone-alt"></i></div>
-                        <span class="b-badge">Konuşmacı</span>
-                        <h3>Uludağ Üniversitesi Genç Girişimciler Kulübü Etkinlikleri 2025</h3>
-                        <p>Yapay Zeka ile Yazılım Geliştirme ve Kariyer Planlaması üzerine konuşma.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="b-box b-wide glass-card reveal-up" style="transition-delay: 0.1s;">
-                    <div class="b-content wide-flex">
-                        <div>
-                            <div class="b-icon"><i class="fas fa-trophy"></i></div>
-                            <span class="b-badge highlight">3.lük Ödülü</span>
-                            <h3>Bursa Anadolu Lisesi Fikir Geliştirici Yarışması</h3>
-                            <p>Ulusal düzeyde gerçekleştirilen fikir geliştirici yarışmasında projemiz 3.lük ödülü
-                                kazanmıştır.</p>
-                        </div>
-                        <div class="b-action">
-                            <a href="#" class="btn-circle"><i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="b-box b-wide glass-card reveal-up" style="transition-delay: 0.3s;">
-                    <div class="b-content wide-flex">
-                        <div>
-                            <div class="b-icon"><i class="fas fa-globe-americas"></i></div>
-                            <h3>Açık Kaynak Katkı Günleri</h3>
-                            <p>Global projelere kod katkısı ve genç yeteneklere mentorluk.</p>
-                        </div>
-                        <div class="b-action">
-                            <a href="#" class="btn-circle"><i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Sertifikalar -->
-    <section class="certificates section-pad" id="sertifikalar">
-        <div class="container">
-            <div class="section-title reveal-up">
-                <span class="glow-text">05 // BAŞARILARIM</span>
-                <h2>Sertifikalar & Eğitimler</h2>
-            </div>
-
-            <div class="certs-grid">
-                <!-- Sertifika 1 -->
-                <div class="cert-card glass-card reveal-up">
-                    <div class="cert-visual">
-                        <img src="contents/sertifika1.png" alt="React ile Web Uygulama Geliştirme Sertifikası"
-                            class="cert-img" onerror="this.style.opacity='0'">
-                        <div class="cert-overlay">
-                            <a href="contents/sertifika1.png" target="_blank" class="cert-btn">
-                                <i class="fas fa-expand-arrows-alt"></i> Sertifikayı İncele
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-details">
-                        <div class="cert-meta">
-                            <span class="cert-org">BTK Akademi</span>
-                            <h3 class="cert-title">React ile Web Uygulama Geliştirme</h3>
-                            <p class="cert-date">Haziran 2024</p>
-                        </div>
-                        <div class="cert-footer">
-                            <a href="#" class="cert-verify-link">
-                                <i class="fas fa-external-link-alt"></i> Sorgula
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Sertifika 2 -->
-                <div class="cert-card glass-card reveal-up" style="transition-delay: 0.1s;">
-                    <div class="cert-visual">
-                        <img src="contents/sertifika2.png" alt="Google UX/UI Tasarım Temelleri Sertifikası"
-                            class="cert-img" onerror="this.style.opacity='0'">
-                        <div class="cert-overlay">
-                            <a href="contents/sertifika2.png" target="_blank" class="cert-btn">
-                                <i class="fas fa-expand-arrows-alt"></i> Sertifikayı İncele
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-details">
-                        <div class="cert-meta">
-                            <span class="cert-org">Kurumsal Tasarım Eğitimi</span>
-                            <h3 class="cert-title">Canva ile Profesyonel Tasarım</h3>
-                            <p class="cert-date">Mart 2026</p>
-                        </div>
-                        <div class="cert-footer">
-                            <a href="#" class="cert-verify-link">
-                                <i class="fas fa-external-link-alt"></i> Sorgula
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Referanslar -->
-    <section class="references section-pad" id="referanslar">
-        <div class="container">
-            <div class="section-title reveal-up">
-                <span class="glow-text">06 // REFERANSLAR</span>
-                <h2>Akademik Referanslar</h2>
-            </div>
-
-            <div class="references-grid">
-                <!-- Referans 1 -->
-                <div class="ref-card glass-card reveal-up">
-                    <div class="ref-header">
-                        <div class="ref-avatar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <div class="ref-meta">
-                            <h3>Sümeyye KORKMAZ</h3>
-                            <p>Bölüm Başkanı</p>
-                            <div class="ref-university">Manisa Celal Bayar Üniversitesi</div>
-                        </div>
-                    </div>
-                    <div class="ref-body">
-                        <i class="fas fa-quote-right quote-icon"></i>
-                        <p>"Serhat, akademik disiplini, web programlama teknolojilerine olan ilgisi ve projelerindeki
-                            üstün estetik algısı ile bölümümüzün en parlak öğrencilerinden biri olmuştur."</p>
-                    </div>
-                    <div class="ref-footer">
-                        <a href="mailto:[hoca1@cbu.edu.tr]" class="ref-contact-btn">
-                            <i class="fas fa-envelope"></i> [sumeyyekorkmaz@cbu.edu.tr]
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Referans 2 -->
-                <div class="ref-card glass-card reveal-up" style="transition-delay: 0.1s;">
-                    <div class="ref-header">
-                        <div class="ref-avatar">
-                            <i class="fas fa-user-tie"></i>
-                        </div>
-                        <div class="ref-meta">
-                            <h3>Tuğrul DURAK</h3>
-                            <p>Öğretim Üyesi</p>
-                            <div class="ref-university">Manisa Celal Bayar Üniversitesi</div>
-                        </div>
-                    </div>
-                    <div class="ref-body">
-                        <i class="fas fa-quote-right quote-icon"></i>
-                        <p>"Derslerimde gösterdiği analitik düşünme yeteneği ve karmaşık algoritmaları pratik web
-                            arayüzlerine entegre etme becerisi, Serhat'ı akranlarından bir adım öne çıkarmaktadır."</p>
-                    </div>
-                    <div class="ref-footer">
-                        <a href="mailto:[hoca2@cbu.edu.tr]" class="ref-contact-btn">
-                            <i class="fas fa-envelope"></i> [tugruldurak@cbu.edu.tr]
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Referans 3 -->
-                <div class="ref-card glass-card reveal-up" style="transition-delay: 0.2s;">
-                    <div class="ref-header">
-                        <div class="ref-avatar">
-                            <i class="fas fa-award"></i>
-                        </div>
-                        <div class="ref-meta">
-                            <h3>Gamze Ege KAYA</h3>
-                            <p>Öğretim Üyesi</p>
-                            <div class="ref-university">Manisa Celal Bayar Üniversitesi</div>
-                        </div>
-                    </div>
-                    <div class="ref-body">
-                        <i class="fas fa-quote-right quote-icon"></i>
-                        <p>"Serhat, sadece teorik bilgiyle yetinmeyip bunu özgün projeler ve yenilikçi tasarımlarla
-                            hayata geçiren, vizyoner ve dur durak bilmeyen bir geliştiricidir."</p>
-                    </div>
-                    <div class="ref-footer">
-                        <a href="mailto:[hoca3@cbu.edu.tr]" class="ref-contact-btn">
-                            <i class="fas fa-envelope"></i> [gamzeegekaya@cbu.edu.tr]
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- İletişim / Footer -->
-    <footer class="footer-premium" id="iletisim">
-        <div class="footer-glow"></div>
-        <div class="container relative">
-            <div class="cta-box glass-card reveal-up">
-                <h2>Bir Sonraki Büyük Projenizi<br>Benimle Geliştirin.</h2>
-                <p>Fikirlerinizi premium bir dijital gerçekliğe dönüştürmek için hazır mısınız?</p>
-                <a href="mailto:[serhatyaziciegitim@gmail.com]" class="btn btn-primary">
-                    Hemen İletişime Geçin <i class="fas fa-paper-plane"></i>
+            <!-- Top Navigation Bar inside Hero -->
+            <nav class="hero-nav" aria-label="Ana Navigasyon">
+                <a href="#top" class="brand-logo">
+                    Serhat<span class="brand-dot">.</span>
                 </a>
+
+                <div class="nav-pill-group" id="navPillGroup">
+                    <a href="#top" class="nav-pill active">Ana Sayfa</a>
+                    <a href="#hakkimda" class="nav-pill">Hakkımda</a>
+                    <a href="#yetenekler" class="nav-pill">Yetenekler</a>
+                    <a href="#projeler" class="nav-pill">Projeler</a>
+                    <a href="#sertifikalar" class="nav-pill">Sertifikalar</a>
+                    <a href="#iletisim" class="nav-pill">İletişim</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="https://github.com/serhategitimhesabi" target="_blank" rel="noopener noreferrer" class="icon-circle-btn" title="GitHub" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="contents/SERHAT YAZICI CV.pdf" target="_blank" rel="noopener noreferrer" class="icon-circle-btn" title="Özgeçmiş (CV)" aria-label="Özgeçmiş PDF">
+                        <i class="fas fa-file-lines"></i>
+                    </a>
+                    <button type="button" class="cta-pill cta-pill--accent" data-open-contact>
+                        <span>İLETİŞİME GEÇ</span>
+                        <span class="cta-arrow"><i class="fas fa-arrow-right"></i></span>
+                    </button>
+                    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Hero Main Content Grid -->
+            <div class="hero-content">
+                <!-- Left Column: Eyebrow, Display Headline, Floating Note, Metrics -->
+                <div class="hero-left">
+                    <div class="eyebrow-pill">
+                        <span class="eyebrow-icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></span>
+                        <span>FULL-STACK GELİŞTİRİCİ · BURSA</span>
+                    </div>
+
+                    <div class="hero-headline-row">
+                        <h1 class="hero-title">
+                            MODERN WEB<br>
+                            VE DİJİTAL<br>
+                            <span class="hero-title-italic">DENEYİM</span>
+                        </h1>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-card metric-card--light">
+                            <span class="metric-num">5</span>
+                            <span class="metric-label">Geliştirilen Proje &amp; Müşteri İşi</span>
+                        </div>
+                        <div class="metric-card metric-card--glass metric-card--map">
+                            <div class="bursa-map-bg" aria-hidden="true">
+                                <div class="bursa-map-stage">
+                                    <img src="contents/turkey-map.png" alt="" class="bursa-map-img" loading="eager">
+                                    <span class="bursa-pin"></span>
+                                </div>
+                            </div>
+                            <span class="metric-num metric-num--clock" id="bursaClock">--:--:--</span>
+                            <span class="metric-label">Bursa, TR · UTC+03:00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Center-Bottom Intro & Dual CTAs -->
+                <div class="hero-center-bottom">
+                    <p class="hero-lead">
+                        Tasarım ve teknolojiyi bir araya getirerek, modern arayüzler ve güçlü dijital deneyimler geliştiriyorum. Her projede estetik, işlevsellik ve kullanıcı deneyimini ön planda tutuyorum.
+                    </p>
+                    <div class="hero-cta-row">
+                        <a href="#projeler" class="cta-pill cta-pill--light">
+                            <span>PROJELERİ İNCELE</span>
+                            <span class="cta-arrow cta-arrow--accent"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <a href="contents/SERHAT YAZICI CV.pdf" target="_blank" rel="noopener noreferrer" class="cta-pill cta-pill--glass">
+                            <span>ÖZGEÇMİŞ (CV)</span>
+                            <span class="cta-arrow cta-arrow--light"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Floating Availability & Direct Contact Card + Social Dots -->
+                <div class="hero-right">
+                    <div class="availability-card">
+                        <div class="avail-status">
+                            <span class="status-pulse"></span>
+                            <span>Daha Kapsamlı bir Proje İçin</span>
+                        </div>
+                        <div class="avail-photo">
+                            <img src="contents/yagizdigital.PNG" alt="Yağız Digital" class="avail-slide avail-slide--one" loading="eager">
+                            <img src="contents/yagizdigital2.png" alt="Yağız Digital" class="avail-slide avail-slide--two" loading="eager">
+                        </div>
+                        <div class="avail-contact">
+                            <span class="avail-brand">YAGIZ DIGITAL</span>
+                        </div>
+                        <!-- İleride eklenecek Yağız Digital bağlantısı -->
+                        <a href="#" class="cta-pill cta-pill--accent cta-pill--full">
+                            <span>HEMEN ULAŞ</span>
+                            <span class="cta-arrow"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials" aria-label="Sosyal Bağlantılar">
+                        <a href="https://github.com/serhategitimhesabi" target="_blank" rel="noopener noreferrer" class="social-dot" title="GitHub" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/in/serhat-yazici-3a06b73b0/" target="_blank" rel="noopener noreferrer" class="social-dot" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/serhatyazici.dev/" target="_blank" rel="noopener noreferrer" class="social-dot" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <button type="button" class="social-dot copy-email-btn" data-email="serhatyaziciegitim@gmail.com" title="E-postayı Kopyala" aria-label="E-postayı Kopyala"><i class="fas fa-envelope" aria-hidden="true"></i></button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ════════════════════════════════════════════════════════
+             TECH STACK STRIP (Logo Strip Muadili)
+             ════════════════════════════════════════════════════════ -->
+        <section class="stack-strip reveal" aria-label="Teknoloji Yığını">
+            <p class="stack-strip-caption">
+                Projelerimde aktif olarak kullandığım geliştirme dilleri ve araçlar
+            </p>
+            <div class="stack-strip-items">
+                <span><i class="fab fa-php" aria-hidden="true"></i> PHP</span>
+                <span><i class="fab fa-js" aria-hidden="true"></i> JavaScript</span>
+                <span><i class="fab fa-html5" aria-hidden="true"></i> HTML5 / CSS3</span>
+                <span>
+                    <svg class="stack-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <ellipse cx="12" cy="6" rx="7" ry="3"/>
+                        <path d="M5 6V12C5 13.66 8.13 15 12 15C15.87 15 19 13.66 19 12V6"/>
+                        <path d="M5 12V18C5 19.66 8.13 21 12 21C15.87 21 19 19.66 19 18V12"/>
+                    </svg>
+                    SQLite
+                </span>
+                <span><i class="fab fa-figma" aria-hidden="true"></i> Figma</span>
+                <span>
+                    <svg class="stack-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2C12.3 7.1 16.9 11.7 22 12C16.9 12.3 12.3 16.9 12 22C11.7 16.9 7.1 12.3 2 12C7.1 11.7 11.7 7.1 12 2Z"/>
+                    </svg>
+                    Gemini AI
+                </span>
+                <span>
+                    <svg class="stack-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3a4.5 4.5 0 0 1 4.2 2.9 4.5 4.5 0 0 1 3.7 6.2 4.5 4.5 0 0 1-1.6 6.1 4.5 4.5 0 0 1-6.3 2.5 4.5 4.5 0 0 1-6.3-2.5 4.5 4.5 0 0 1-1.6-6.1 4.5 4.5 0 0 1 3.7-6.2A4.5 4.5 0 0 1 12 3Z"/>
+                        <polygon points="12 8.2 15.3 10.1 15.3 13.9 12 15.8 8.7 13.9 8.7 10.1" stroke-width="1.5"/>
+                    </svg>
+                    ChatGPT
+                </span>
+                <span>
+                    <svg class="stack-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="12" y1="3" x2="12" y2="21"/>
+                        <line x1="4.2" y1="7.5" x2="19.8" y2="16.5"/>
+                        <line x1="19.8" y1="7.5" x2="4.2" y2="16.5"/>
+                        <line x1="7.5" y1="4.2" x2="16.5" y2="19.8"/>
+                        <line x1="16.5" y1="4.2" x2="7.5" y2="19.8"/>
+                    </svg>
+                    Claude AI
+                </span>
+            </div>
+        </section>
+
+        <!-- ════════════════════════════════════════════════════════
+             ABOUT & EDUCATION SECTION (Referans "ABOUT US" Bölümü)
+             ════════════════════════════════════════════════════════ -->
+        <section class="section-block reveal" id="hakkimda">
+            <div class="section-header-split">
+                <div class="eyebrow-pill eyebrow-pill--dark">
+                    <span class="eyebrow-icon"><i class="fas fa-user" aria-hidden="true"></i></span>
+                    <span>HAKKIMDA</span>
+                </div>
+                <h2 class="section-title">
+                    FİKİRDEN CANLI YAYINA<br>
+                    ÖZGÜN <span class="text-accent">WEB ÇÖZÜMLERİ</span>
+                </h2>
+            </div>
+
+            <div class="about-bento">
+                <!-- Left Tall Photo Card -->
+                <div class="about-visual-card">
+                    <img src="contents/profile.jpg" alt="Serhat YAZICI — Full-Stack Web Geliştirici" loading="lazy">
+                    <div class="about-visual-overlay"></div>
+                    <div class="about-visual-badge">
+                        <span class="badge-strong">MCBÜ</span>
+                        <span>Web Tasarım ve Kodlama</span>
+                    </div>
+                </div>
+
+                <!-- Right Editorial + 2 Bento Cards -->
+                <div class="about-right-col">
+                    <div class="about-editorial">
+                        <p class="about-lead">
+                            Ön yüzde kullanıcı dostu ve mobil uyumlu arayüzler tasarlarken; arka yüzde PHP, ASP.NET ve ilişkisel veritabanı mimarileriyle güvenli, sürdürülebilir web uygulamaları geliştiriyorum.
+                        </p>
+                        <p class="about-subtext">
+                            Kendini geliştirmeye açık, çözüm odaklı bir geliştirici olarak karşılaştığım problemlere farklı açılardan yaklaşmayı, araştırmayı ve 2209 TÜBİTAK ile gönüllü projelerde üretken rol almayı önemsiyorum.
+                        </p>
+                        <div class="about-btn-row">
+                            <button type="button" class="cta-pill cta-pill--outline" data-open-refs>
+                                <span>AKADEMİK REFERANSLAR</span>
+                                <span class="cta-arrow cta-arrow--light"><i class="fas fa-arrow-right"></i></span>
+                            </button>
+                            <a href="contents/SERHAT YAZICI CV.pdf" target="_blank" rel="noopener noreferrer" class="cta-pill cta-pill--ghost">
+                                <span>CV İNDİR (PDF)</span>
+                                <span class="cta-arrow cta-arrow--outline"><i class="fas fa-arrow-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="about-cards-row">
+                        <!-- Light Pearl Stat Card -->
+                        <div class="bento-stat bento-stat--light">
+                            <div class="bento-stat-top">
+                                <span class="bento-big-num">8+</span>
+                                <p>Ön yüz tasarımından veritabanı yönetimine kadar aktif teknoloji &amp; araç hakimiyeti.</p>
+                            </div>
+                            <div class="bento-stat-bottom">
+                                <div class="mini-tags">
+                                    <span>PHP</span>
+                                    <span>C#</span>
+                                    <span>Figma</span>
+                                </div>
+                                <button type="button" class="cta-pill cta-pill--accent cta-pill--sm" data-open-contact>
+                                    <span>BAŞLAYALIM</span>
+                                    <span class="cta-arrow"><i class="fas fa-arrow-right"></i></span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Accent Gradient Dark Stat Card -->
+                        <a href="#sertifikalar" class="bento-stat bento-stat--visual">
+                            <div class="bento-visual-glow" aria-hidden="true"></div>
+                            <div class="bento-stat-top">
+                                <span class="bento-big-num">78 Saat</span>
+                                <p>BTK Akademi React Geliştirme (60 Saat) ve Boğaziçi Enstitüsü Kurumsal Tasarım (18 Saat) sertifikalı eğitim.</p>
+                            </div>
+                            <div class="bento-stat-link">
+                                <span>Sertifikaları İncele</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ════════════════════════════════════════════════════════
+             SERVICES / CAPABILITIES SECTION (Referans "OUR SERVICES")
+             ════════════════════════════════════════════════════════ -->
+        <section class="section-block reveal" id="yetenekler">
+            <div class="section-header-split section-header-split--right">
+                <div class="eyebrow-pill eyebrow-pill--dark">
+                    <span class="eyebrow-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+                    <span>UZMANLIK ALANLARI</span>
+                </div>
+                <h2 class="section-title">
+                    ÖLÇEKLENEBİLİR<br>
+                    DİJİTAL ÜRÜNLER <span class="text-accent">İNŞA EDİYORUM</span>
+                </h2>
+            </div>
+
+            <div class="services-bento">
+                <!-- Card 1: Light -->
+                <article class="service-card service-card--light">
+                    <div class="service-card-head">
+                        <h3>UI/UX &amp;<br>Arayüz Tasarımı</h3>
+                        <span class="service-circle service-circle--dark"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                    <p>Figma ile prototipleme, tipografik hiyerarşi, göz yormayan modern renk sistemleri ve kullanıcı akışları.</p>
+                    <div class="service-tags">
+                        <span>Figma</span>
+                        <span>Kurumsal Tasarım</span>
+                        <span>Responsive UI</span>
+                    </div>
+                </article>
+
+                <!-- Card 2: Signature Accent -->
+                <article class="service-card service-card--accent">
+                    <div class="service-card-head">
+                        <h3>Back-End &amp;<br>Veritabanı</h3>
+                        <span class="service-circle service-circle--light"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                    <p>PHP ve ASP.NET (C#) ile güvenli oturum yönetimi, modüler CRUD panelleri, MySQL ve SQLite mimarileri.</p>
+                    <div class="service-tags service-tags--light">
+                        <span>PHP</span>
+                        <span>ASP.NET</span>
+                        <span>MySQL</span>
+                        <span>SQLite</span>
+                    </div>
+                </article>
+
+                <!-- Center Minimal Philosophy Note -->
+                <div class="service-center-note">
+                    <p>Gereksiz karmaşaya değil, gerçekten çalışan ve değer üreten çözümlere odaklanıyorum.</p>
+                </div>
+
+                <!-- Card 3: Light -->
+                <article class="service-card service-card--light">
+                    <div class="service-card-head">
+                        <h3>Ön Yüz &amp;<br>Mobil Uyum</h3>
+                        <span class="service-circle service-circle--dark"><i class="fas fa-arrow-right"></i></span>
+                    </div>
+                    <p>Semantik HTML5, modern CSS3 grid sistemleri, JavaScript (ES6+), React temelleri ve cPanel canlı yayın.</p>
+                    <div class="service-tags">
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>HTML5 / CSS3</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ════════════════════════════════════════════════════════
+             PROJECTS SECTION (Geliştirdiğim Projeler & Yaptığım İşler)
+             ════════════════════════════════════════════════════════ -->
+        <section class="section-block reveal" id="projeler">
+            <div class="section-header-split">
+                <div class="eyebrow-pill eyebrow-pill--dark">
+                    <span class="eyebrow-icon"><i class="fas fa-code" aria-hidden="true"></i></span>
+                    <span>SEÇKİN ÇALIŞMALAR</span>
+                </div>
+                <h2 class="section-title">
+                    GELİŞTİRDİĞİM <span class="text-accent">PROJELER</span><br>
+                    &amp; YAPTIĞIM İŞLER
+                </h2>
+            </div>
+
+            <!-- 1. Alt Grup: Geliştirdiğim Projeler -->
+            <div class="project-group">
+                <div class="project-group-head">
+                    <h3 class="project-group-title">GELİŞTİRDİĞİM PROJELER</h3>
+                    <span class="project-group-count">3 Proje</span>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: BizBize -->
+                    <button type="button" class="project-card" data-project-id="bizbize">
+                        <div class="project-media">
+                            <img src="contents/project1.png" alt="BizBize Uygulama Önizlemesi" loading="lazy">
+                            <span class="project-cat-badge">Full-Stack Web App</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-title-row">
+                                <h3>BizBize</h3>
+                                <span class="project-arrow"><i class="fas fa-arrow-right"></i></span>
+                            </div>
+                            <p>Çiftlere özel kapalı devre anı biriktirme, zaman kapsülü ve karar çarkı sunan mobil öncelikli web uygulaması.</p>
+                            <div class="project-stack">
+                                <span>PHP</span>
+                                <span>SQLite</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </button>
+
+                    <!-- Project 2: Budgetify -->
+                    <button type="button" class="project-card" data-project-id="budgetify">
+                        <div class="project-media">
+                            <img src="contents/project3.jfif" alt="Budgetify Finansal Analiz Paneli" loading="lazy">
+                            <span class="project-cat-badge">Finans &amp; Yönetim Paneli</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-title-row">
+                                <h3>Budgetify</h3>
+                                <span class="project-arrow"><i class="fas fa-arrow-right"></i></span>
+                            </div>
+                            <p>Gelir ve gider dağılımını grafiklerle analiz eden, veri yedekleme ve akıllı raporlama sunan bütçe yönetim paneli.</p>
+                            <div class="project-stack">
+                                <span>PHP</span>
+                                <span>Dashboard UI</span>
+                                <span>Analitik</span>
+                            </div>
+                        </div>
+                    </button>
+
+                    <!-- Project 3: CampusPortfolio -->
+                    <button type="button" class="project-card" data-project-id="campusportfolio">
+                        <div class="project-media">
+                            <img src="contents/project2.jfif" alt="CampusPortfolio Konsept Önizlemesi" loading="lazy">
+                            <span class="project-cat-badge">Öğrenci Platformu</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-title-row">
+                                <h3>CampusPortfolio</h3>
+                                <span class="project-arrow"><i class="fas fa-arrow-right"></i></span>
+                            </div>
+                            <p>Üniversite öğrencilerinin projelerini, becerilerini ve kariyer yolculuklarını tek çatı altında sergilediği dijital vitrin konsepti.</p>
+                            <div class="project-stack">
+                                <span>UI/UX</span>
+                                <span>Web Tasarım</span>
+                                <span>Konsept</span>
+                            </div>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 2. Alt Grup: Yaptığım İşler -->
+            <div class="project-group">
+                <div class="project-group-head">
+                    <h3 class="project-group-title">YAPTIĞIM İŞLER</h3>
+                    <span class="project-group-count">2 İş</span>
+                </div>
+
+                <div class="projects-grid projects-grid--two">
+                    <!-- Work 1: Baf Mobilya -->
+                    <button type="button" class="project-card" data-project-id="bafmobilya">
+                        <div class="project-media">
+                            <img src="contents/bussines1.png" alt="Baf Mobilya Kurumsal Web Sitesi Önizlemesi" loading="lazy">
+                            <span class="project-cat-badge">Kurumsal Web &amp; Canlı</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-title-row">
+                                <h3>Baf Mobilya</h3>
+                                <span class="project-arrow"><i class="fas fa-arrow-right"></i></span>
+                            </div>
+                            <p>Markanın ürün gamını hızlı ve responsive bir arayüzle sergileyen, canlı sunucuda yayında kurumsal web sitesi.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>cPanel</span>
+                            </div>
+                        </div>
+                    </button>
+
+                    <!-- Work 2: Cido Butik Kafe -->
+                    <button type="button" class="project-card" data-project-id="cidokafe">
+                        <div class="project-media">
+                            <img src="contents/bussines2.png" alt="Cido Butik Kafe Web Sitesi Önizlemesi" loading="lazy">
+                            <span class="project-cat-badge">Marka Web &amp; Arayüz</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-title-row">
+                                <h3>Cido Butik Kafe</h3>
+                                <span class="project-arrow"><i class="fas fa-arrow-right"></i></span>
+                            </div>
+                            <p>Mekânın sıcak atmosferini yansıtan, mobil uyumlu dijital menü ve kurumsal tanıtım arayüzü çalışması.</p>
+                            <div class="project-stack">
+                                <span>UI/UX</span>
+                                <span>HTML5 / CSS3</span>
+                                <span>Mobil Uyum</span>
+                            </div>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ════════════════════════════════════════════════════════
+             CERTIFICATES, EDUCATION & REFERENCES SECTION
+             ════════════════════════════════════════════════════════ -->
+        <section class="section-block reveal" id="sertifikalar">
+            <div class="section-header-split section-header-split--right">
+                <div class="eyebrow-pill eyebrow-pill--dark">
+                    <span class="eyebrow-icon"><i class="fas fa-award" aria-hidden="true"></i></span>
+                    <span>EĞİTİM &amp; SERTİFİKALAR</span>
+                </div>
+                <h2 class="section-title">
+                    AKADEMİK TEMEL &amp;<br>
+                    <span class="text-accent">SERTİFİKALAR</span>
+                </h2>
+            </div>
+
+            <div class="credentials-grid">
+                <!-- Certificate 1 -->
+                <button type="button" class="cert-card" data-cert-img="contents/sertifika1.png" data-cert-title="BTK Akademi — React ile Web Uygulama Geliştirme Eğitimi (60 Saat)">
+                    <div class="cert-thumb">
+                        <img src="contents/sertifika1.png" alt="BTK Akademi React ile Web Uygulama Geliştirme Sertifikası" loading="lazy">
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-meta">BTK Akademi · 60 Saat · Haziran 2024</span>
+                        <h3>React ile Web Uygulama Geliştirme</h3>
+                        <span class="cert-cta">Sertifikayı Büyüt <i class="fas fa-expand"></i></span>
+                    </div>
+                </button>
+
+                <!-- Certificate 2 -->
+                <button type="button" class="cert-card" data-cert-img="contents/sertifika2.png" data-cert-title="Boğaziçi Enstitüsü — Kurumsal Tasarım Eğitimi (18 Saat)">
+                    <div class="cert-thumb">
+                        <img src="contents/sertifika2.png" alt="Boğaziçi Enstitüsü Kurumsal Tasarım Eğitimi Sertifikası" loading="lazy">
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-meta">Boğaziçi Enstitüsü · 18 Saat · Mart 2026</span>
+                        <h3>Kurumsal Tasarım Eğitimi</h3>
+                        <span class="cert-cta">Sertifikayı Büyüt <i class="fas fa-expand"></i></span>
+                    </div>
+                </button>
+            </div>
+
+            <!-- Academic & Volunteer Highlights + References Trigger -->
+            <div class="edu-ref-strip">
+                <div class="edu-card">
+                    <span class="edu-tag">Eğitim &amp; Etkinlikler</span>
+                    <h3>Manisa Celal Bayar Üniversitesi</h3>
+                    <p>Kula M.Y.O. — Web Tasarım ve Kodlama programı öğrencisi. 2209 TÜBİTAK Projesi, Kariyer Planlama Etkinliği ve Köy Çocuklarına Kitap Desteği gönüllü projelerinde aktif görev aldı.</p>
+                </div>
+
+                <div class="ref-summary-card">
+                    <div>
+                        <span class="edu-tag">Akademik Referanslar</span>
+                        <h3>3 Öğretim Üyesi Referansı</h3>
+                        <p>Sümeyye Korkmaz Sarıcalar, Tuğrul Durak ve Gamze Ege Kahya tarafından verilen akademik değerlendirme, YÖK Akademik profilleri ve iletişim bilgileri.</p>
+                    </div>
+                    <button type="button" class="cta-pill cta-pill--light" data-open-refs>
+                        <span>TÜM REFERANSLARI OKU</span>
+                        <span class="cta-arrow cta-arrow--accent"><i class="fas fa-arrow-right"></i></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ════════════════════════════════════════════════════════
+             FAQ SECTION (SEO & Müşteri Dönüşümü)
+             ════════════════════════════════════════════════════════ -->
+        <section class="section-block reveal" id="sss">
+            <div class="section-header-split">
+                <div class="eyebrow-pill eyebrow-pill--dark">
+                    <span class="eyebrow-icon"><i class="fas fa-circle-question" aria-hidden="true"></i></span>
+                    <span>SIKÇA SORULAN SORULAR</span>
+                </div>
+                <h2 class="section-title">
+                    PROJE SÜRECİ &amp;<br>
+                    <span class="text-accent">MERAK EDİLENLER</span>
+                </h2>
+            </div>
+
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary class="faq-question">
+                        <span>Kurumsal web sitesi veya özel yazılım projesi ne kadar sürede hazırlanır?</span>
+                        <span class="faq-icon"><i class="fas fa-plus" aria-hidden="true"></i></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Kurumsal tanıtım siteleri kapsamına göre genellikle 1 ila 2 hafta içinde yayına alınır. Özel yönetim panelli (CMS) veya veritabanı mimarili web uygulamaları ise ihtiyaç analizi ve test süreçleriyle birlikte proje takvimine göre planlanır.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" open>
+                    <summary class="faq-question">
+                        <span>Hazırlanan web siteleri mobil uyumlu ve SEO altyapısına hazır mı?</span>
+                        <span class="faq-icon"><i class="fas fa-plus" aria-hidden="true"></i></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Evet. Tüm projeler mobile-first yaklaşımıyla her ekran boyutuna uyumlu, semantik HTML5 yapısı, hızlı sayfa yükleme optimizasyonu ve arama motorlarının anlayacağı Schema.org teknik SEO standartlarıyla geliştirilir.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span>Hangi teknolojilerle geliştirme yapıyorsunuz?</span>
+                        <span class="faq-icon"><i class="fas fa-plus" aria-hidden="true"></i></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Ön yüzde HTML5, CSS3, JavaScript ve React temelleri; arka yüzde PHP ve ASP.NET (C#); veritabanı katmanında MySQL ve SQLite; arayüz ve prototip tasarımında ise Figma kullanıyorum.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        <span>Freelance proje, staj veya iş birliği için nasıl iletişime geçebilirim?</span>
+                        <span class="faq-icon"><i class="fas fa-plus" aria-hidden="true"></i></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Bursa merkezli çalışmakla birlikte Türkiye geneli uzaktan projelere ve ekip içi rollere açığım. <strong>serhatyaziciegitim@gmail.com</strong> adresinden veya <strong>0 533 488 5344</strong> numaralı telefondan doğrudan ulaşabilirsiniz.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- ════════════════════════════════════════════════════════
+             FOOTER CONTACT CARD
+             ════════════════════════════════════════════════════════ -->
+        <footer class="footer-card reveal" id="iletisim">
+            <div class="footer-glow" aria-hidden="true"></div>
+            <div class="footer-top">
+                <div class="footer-left">
+                    <div class="eyebrow-pill">
+                        <span class="eyebrow-icon"><i class="fas fa-paper-plane" aria-hidden="true"></i></span>
+                        <span>BİRLİKTE ÇALIŞALIM</span>
+                    </div>
+                    <h2 class="footer-title">
+                        YENİ BİR PROJEYE<br>
+                        <span class="hero-title-italic">BAŞLAYALIM</span>
+                    </h2>
+                </div>
+                <div class="footer-right">
+                    <p>Web geliştirme, kurumsal arayüz tasarımı veya ekip içi iş birlikleri için benimle doğrudan iletişime geçebilirsiniz.</p>
+                    <div class="footer-cta-row">
+                        <button type="button" class="cta-pill cta-pill--light copy-email-btn" data-email="serhatyaziciegitim@gmail.com">
+                            <span>serhatyaziciegitim@gmail.com</span>
+                            <span class="cta-arrow cta-arrow--accent"><i class="fas fa-copy"></i></span>
+                        </button>
+                        <button type="button" class="cta-pill cta-pill--accent" data-open-contact>
+                            <span>İLETİŞİM PENCERESİ</span>
+                            <span class="cta-arrow"><i class="fas fa-arrow-right"></i></span>
+                        </button>
+                    </div>
+                </div>
             </div>
 
             <div class="footer-bottom">
-                <div class="f-brand">
-                    <a href="#" class="logo">SY<span>.</span></a>
-                    <p>Serhat YAZICI Farkını Hissedin.</p>
+                <span class="footer-brand">Serhat<span class="brand-dot">.</span> &copy; 2026 Serhat YAZICI · Bursa, Türkiye</span>
+                <div class="footer-links">
+                    <a href="https://github.com/serhategitimhesabi" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/serhat-yazici-3a06b73b0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://www.instagram.com/serhatyazici.dev/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="contents/SERHAT YAZICI CV.pdf" target="_blank" rel="noopener noreferrer">Özgeçmiş (CV)</a>
                 </div>
-                <div class="f-socials">
-                    <a href="https://www.linkedin.com/in/serhat-yazici-3a06b73b0/"><i
-                            class="fab fa-linkedin-in"></i></a>
-                    <a href="https://github.com/serhategitimhesabi"><i class="fab fa-github"></i></a>
-                    <a href="https://www.instagram.com/seerh4tt/"><i class="fab fa-instagram"></i></a>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- ══════════ PROJE VAKA ANALİZİ MODALI ══════════ -->
+    <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="pmClose" aria-label="Kapat">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-preview-wrap" id="pmPreviewWrap" hidden>
+                <img id="pmPreviewImg" src="" alt="">
+            </div>
+            <span class="modal-badge" id="pmCat"></span>
+            <h2 class="modal-title" id="pmTitle"></h2>
+            <p class="modal-desc" id="pmDesc"></p>
+
+            <div class="modal-block">
+                <h3>Teknik Zorluk</h3>
+                <p id="pmChallenge"></p>
+            </div>
+            <div class="modal-block">
+                <h3>Çözüm Yaklaşımı</h3>
+                <p id="pmSolution"></p>
+            </div>
+            <div class="modal-block">
+                <h3>Mimari</h3>
+                <p id="pmArch"></p>
+            </div>
+
+            <div class="modal-stack" id="pmStack"></div>
+            <div class="modal-actions" id="pmActions"></div>
+        </div>
+    </div>
+
+    <!-- ══════════ SERTİFİKA ÖNİZLEME MODALI ══════════ -->
+    <div class="modal-overlay" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+        <div class="modal-card modal-card--cert">
+            <button type="button" class="modal-close" id="certClose" aria-label="Kapat">
+                <i class="fas fa-times"></i>
+            </button>
+            <span class="modal-badge">Sertifika</span>
+            <h2 class="modal-title" id="certModalTitle"></h2>
+            <div class="cert-full-img-wrap">
+                <img id="certModalImg" src="" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════ İLETİŞİM MODALI ══════════ -->
+    <div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="cmTitle">
+        <div class="modal-card modal-card--sm">
+            <button type="button" class="modal-close" id="cmClose" aria-label="Kapat">
+                <i class="fas fa-times"></i>
+            </button>
+            <span class="modal-badge">İletişim</span>
+            <h2 class="modal-title" id="cmTitle">İletişime Geç</h2>
+            <p class="modal-desc">Projeleriniz, staj veya iş birliği fırsatları için doğrudan ulaşabilirsiniz.</p>
+
+            <div class="contact-email-box">
+                <a href="mailto:serhatyaziciegitim@gmail.com">serhatyaziciegitim@gmail.com</a>
+                <button type="button" class="cta-pill cta-pill--light cta-pill--sm copy-email-btn" data-email="serhatyaziciegitim@gmail.com">
+                    <span>Kopyala</span>
+                </button>
+            </div>
+
+            <div class="contact-phone-row">
+                <i class="fas fa-phone"></i>
+                <a href="tel:+905334885344">0 533 488 5344</a>
+                <span>· Bursa / Türkiye</span>
+            </div>
+
+            <div class="modal-actions">
+                <a href="https://github.com/serhategitimhesabi" target="_blank" rel="noopener noreferrer" class="cta-pill cta-pill--glass cta-pill--sm">
+                    <i class="fab fa-github"></i> <span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/serhat-yazici-3a06b73b0/" target="_blank" rel="noopener noreferrer" class="cta-pill cta-pill--glass cta-pill--sm">
+                    <i class="fab fa-linkedin-in"></i> <span>LinkedIn</span>
+                </a>
+                <a href="contents/SERHAT YAZICI CV.pdf" target="_blank" rel="noopener noreferrer" class="cta-pill cta-pill--accent cta-pill--sm">
+                    <i class="fas fa-file-lines"></i> <span>CV PDF</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════ REFERANSLAR MODALI ══════════ -->
+    <div class="modal-overlay" id="refsModal" role="dialog" aria-modal="true" aria-labelledby="rmTitle">
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="rmClose" aria-label="Kapat">
+                <i class="fas fa-times"></i>
+            </button>
+            <span class="modal-badge">Akademik Referanslar</span>
+            <h2 class="modal-title" id="rmTitle">Akademik Referanslar</h2>
+
+            <div class="refs-list">
+                <div class="ref-item">
+                    <div class="ref-header">
+                        <div class="ref-avatar" data-initials="SK">
+                            <img src="contents/ref-sumeyye.jfif" alt="Sümeyye Korkmaz Sarıcalar" loading="lazy">
+                        </div>
+                        <div class="ref-meta">
+                            <strong>Sümeyye Korkmaz Sarıcalar</strong>
+                            <span>Bölüm Başkanı · Manisa Celal Bayar Üniversitesi</span>
+                        </div>
+                        <a href="https://akademik.yok.gov.tr/academician-details?authorGuidId=9DF48956E5C8D0D6" target="_blank" rel="noopener noreferrer" class="ref-yok-link" title="YÖK Akademik Profili">
+                            <span>YÖK Akademik</span>
+                            <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <p>“Serhat, akademik disiplini, web programlama teknolojilerine olan ilgisi ve projelerindeki üstün estetik algısı ile bölümümüzün en parlak öğrencilerinden biri olmuştur.”</p>
+                    <div class="ref-footer">
+                        <a href="mailto:sumeyye.korkmaz@cbu.edu.tr" class="ref-email">
+                            <i class="fas fa-envelope" aria-hidden="true"></i> sumeyye.korkmaz@cbu.edu.tr
+                        </a>
+                    </div>
                 </div>
-                <div class="f-copy">
-                    &copy; 2024 Serhat YAZICI. Tüm Hakları Saklıdır.
+
+                <div class="ref-item">
+                    <div class="ref-header">
+                        <div class="ref-avatar" data-initials="TD">
+                            <img src="contents/ref-tugrul.jfif" alt="Tuğrul Durak" loading="lazy">
+                        </div>
+                        <div class="ref-meta">
+                            <strong>Tuğrul Durak</strong>
+                            <span>Öğretim Üyesi · Manisa Celal Bayar Üniversitesi</span>
+                        </div>
+                        <a href="https://akademik.yok.gov.tr/academician-details?authorGuidId=132278920293A2CE" target="_blank" rel="noopener noreferrer" class="ref-yok-link" title="YÖK Akademik Profili">
+                            <span>YÖK Akademik</span>
+                            <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <p>“Derslerimde gösterdiği analitik düşünme yeteneği ve karmaşık algoritmaları pratik web arayüzlerine entegre etme becerisi, Serhat’ı akranlarından bir adım öne çıkarmaktadır.”</p>
+                    <div class="ref-footer">
+                        <a href="mailto:tugrul.durak@cbu.edu.tr" class="ref-email">
+                            <i class="fas fa-envelope" aria-hidden="true"></i> tugrul.durak@cbu.edu.tr
+                        </a>
+                    </div>
+                </div>
+
+                <div class="ref-item">
+                    <div class="ref-header">
+                        <div class="ref-avatar" data-initials="GK">
+                            <img src="contents/ref-gamze.jfif" alt="Gamze Ege Kahya" loading="lazy">
+                        </div>
+                        <div class="ref-meta">
+                            <strong>Gamze Ege Kahya</strong>
+                            <span>Öğretim Üyesi · Manisa Celal Bayar Üniversitesi</span>
+                        </div>
+                        <a href="https://akademik.yok.gov.tr/academician-details?authorGuidId=3608D00BE9226B35" target="_blank" rel="noopener noreferrer" class="ref-yok-link" title="YÖK Akademik Profili">
+                            <span>YÖK Akademik</span>
+                            <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <p>“Serhat, sadece teorik bilgiyle yetinmeyip bunu özgün projeler ve yenilikçi tasarımlarla hayata geçiren, vizyoner ve dur durak bilmeyen bir geliştiricidir.”</p>
+                    <div class="ref-footer">
+                        <a href="mailto:gamze.kahya@cbu.edu.tr" class="ref-email">
+                            <i class="fas fa-envelope" aria-hidden="true"></i> gamze.kahya@cbu.edu.tr
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
-    </footer>
+    </div>
+
+    <!-- ══════════ TOAST ══════════ -->
+    <div class="toast" id="toast" role="alert">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMsg">E-posta adresi kopyalandı!</span>
+    </div>
 
     <script src="script.js"></script>
 </body>
-
 </html>
